@@ -1,4 +1,22 @@
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 WEEK 6: JAVA DATABASE
 Matt Green 
 MS.Ed
@@ -7,52 +25,62 @@ MS.Ed
 -
 197
 DISTRIBUTED JAVA
-JDBC Overview
-2
-JDBC Overview
-What is a JDBC
-JDBC stands for Java Database Connectivity, which is a 
-standard Java API for database
+JDBC Code
+Database Connections
+̈
+Import JDBC Packages:
+Add
+import
+statements to 
+your Java program to import required classes in 
+your Java code.
+̈
+Database URL Formulation:
+This is to create a 
+properly formatted address that points to the 
+database to which you wish to connect.
+̈
+Create Connection Object:
+Finally, code a call to 
+the
+DriverManager
+object's
+getConnection
+( )
+method 
+to establish actual database connection.
+9
+JDBC Code
+Statement Object
+̈
+boolean
+execute (String SQL): 
+Returns a 
+boolean
+value of 
+true if a 
+ResultSet
+object can be retrieved; otherwise, it 
+returns false. Use this method to execute SQL DDL 
+statements or when you need to use truly dynamic SQL.
+̈
+int
+executeUpdate
+(String SQL): 
+Returns the number of rows 
+affected by the execution of the SQL statement. Use this 
+method to execute SQL statements for which you expect to 
+get a number of rows affected 
 -
-independent connectivity 
-between the Java programming language and a wide range 
-of databases.
-The JDBC API supports both two
--
-tier and three
--
-tier processing 
-models for database access but in general, JDBC Architecture 
-consists of two layers 
-−
-§
-JDBC API
-: This provides the application
--
-to
--
-JDBC Manager 
-connection.
-§
-JDBC Driver API
-: This supports the JDBC Manager
--
-to
--
-Driver 
-Connection.
-3
-JDBC Overview
-What is a JDBC
-4
-JDBC Overview
-SQL Commands we will use
-§
-Create
-§
-Drop
-§
-Insert
-§
-Select
-5
+for example, an INSERT, 
+UPDATE, or DELETE statement.
+̈
+ResultSet
+executeQuery
+(String SQL): 
+Returns a 
+ResultSet
+object. Use this method when you expect to get a result set, 
+as you would with a SELECT statement.
+10
+
